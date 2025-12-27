@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Projet_plante"
+config/name="Projet_post_apo"
 run/main_scene="uid://cvtptgoihk8th"
 config/features=PackedStringArray("4.5", "Forward Plus")
 
