@@ -1,0 +1,161 @@
+[gd_scene load_steps=3 format=3 uid="uid://cumnpryvua8lu"]
+
+[ext_resource type="Script" uid="uid://c2hqnwo6fpo2r" path="res://UI/InventoryUI.gd" id="1_dewil"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pouvr"]
+bg_color = Color(0.4783976, 0.6376453, 0.6174382, 0.3764706)
+
+[node name="Menu" type="CanvasLayer"]
+script = ExtResource("1_dewil")
+
+[node name="Background" type="Panel" parent="."]
+custom_minimum_size = Vector2(100, 0)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -232.25
+offset_top = -162.5
+offset_right = 232.25
+offset_bottom = 162.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_pouvr")
+
+[node name="GridContainer" type="GridContainer" parent="Background"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -217.5
+offset_top = -155.0
+offset_right = 217.5
+offset_bottom = 155.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/h_separation = 11
+theme_override_constants/v_separation = 5
+columns = 4
+
+[node name="Slot" type="PanelContainer" parent="Background/GridContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot"]
+layout_mode = 2
+
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot"]
+layout_mode = 2
+
+[node name="Slot2" type="PanelContainer" parent="Background/GridContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot2"]
+layout_mode = 2
+
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot2"]
+layout_mode = 2
+
+[node name="Slot3" type="PanelContainer" parent="Background/GridContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot3"]
+layout_mode = 2
+
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot3"]
+layout_mode = 2
+
+[node name="Slot4" type="PanelContainer" parent="Background/GridContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot4"]
+layout_mode = 2
+
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot4"]
+layout_mode = 2
+
+[node name="Slot5" type="PanelContainer" parent="Background/GridContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot5"]
+layout_mode = 2
+
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot5"]
+layout_mode = 2
+
+[node name="Slot6" type="PanelContainer" parent="Background/GridContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot6"]
+layout_mode = 2
+
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot6"]
+layout_mode = 2
+
+[node name="Slot7" type="PanelContainer" parent="Background/GridContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot7"]
+layout_mode = 2
+
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot7"]
+layout_mode = 2
+
+[node name="Slot8" type="PanelContainer" parent="Background/GridContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot8"]
+layout_mode = 2
+
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot8"]
+layout_mode = 2
+
+[node name="Slot9" type="PanelContainer" parent="Background/GridContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot9"]
+layout_mode = 2
+
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot9"]
+layout_mode = 2
+
+[node name="Slot10" type="PanelContainer" parent="Background/GridContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot10"]
+layout_mode = 2
+
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot10"]
+layout_mode = 2
+
+[node name="Slot11" type="PanelContainer" parent="Background/GridContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot11"]
+layout_mode = 2
+
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot11"]
+layout_mode = 2
+
+[node name="Slot12" type="PanelContainer" parent="Background/GridContainer"]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot12"]
+layout_mode = 2
+
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot12"]
+layout_mode = 2

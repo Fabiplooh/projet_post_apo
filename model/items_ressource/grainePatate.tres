@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=3 format=3 uid="uid://b76xnd3lwnv8q"]
+
+[ext_resource type="Script" uid="uid://bvs22ujxdbu6j" path="res://model/Inventory/ItemData.gd" id="1_sl77c"]
+[ext_resource type="Texture2D" uid="uid://cgpo1pyp3yahh" path="res://resources/Sprite/graine.jpg" id="2_5wklr"]
+
+[resource]
+script = ExtResource("1_sl77c")
+item_identifier = "gpatate"
+item_name = "Graine de patate"
+description = "Une graine de patate"
+texture = ExtResource("2_5wklr")
+quantity = 5
+max_stack = 10
