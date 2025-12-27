@@ -1,7 +1,7 @@
 extends CanvasLayer
 
 @onready var grid_container = $Background/GridContainer
-@onready var button_container = $Background/GridContainer/Button/VBoxContainer
+@onready var button_container = $Background/VBoxContainer
  
 func _ready():
 	InventoryManager.inventory_changed.connect(update_ui)
@@ -20,10 +20,10 @@ func update_ui():
 			var item = inventory_items[i]
 			slot.get_node("Icon").texture = item.texture
 			slot.get_node("Icon").get_node("Quantity").text = str(item.quantity)
-			
 		else:
 			slot.get_node("Icon").texture = null
 			slot.get_node("Icon").get_node("Quantity").text = ""
-
+			
 func toggle_inventory():
 	visible = not visible
+	button_container.visible = false

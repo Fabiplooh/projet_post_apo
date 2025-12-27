@@ -1,4 +1,4 @@
-#DeleteButton.gd
+#PlantButton.gd
 extends Button
 
 

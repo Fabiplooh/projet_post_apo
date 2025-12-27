@@ -149,28 +149,20 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_ao7t0")
 
-[node name="Button" type="Button" parent="CanvasLayer/Background"]
-layout_mode = 0
-offset_left = 9.75
-offset_top = 13.75
-offset_right = 109.75
-offset_bottom = 113.75
-script = ExtResource("17_i13kd")
-
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Background/Button"]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Background"]
 visible = false
 layout_mode = 0
-offset_left = -125.5
-offset_top = -49.25
-offset_right = -35.5
-offset_bottom = 16.75
+offset_left = -115.75
+offset_top = -35.5
+offset_right = -25.75
+offset_bottom = 30.5
 
-[node name="DeleteButton" type="Button" parent="CanvasLayer/Background/Button/VBoxContainer"]
+[node name="DeleteButton" type="Button" parent="CanvasLayer/Background/VBoxContainer"]
 layout_mode = 2
 text = "Supprimer"
 script = ExtResource("18_00u7g")
 
-[node name="PlantButton" type="Button" parent="CanvasLayer/Background/Button/VBoxContainer"]
+[node name="PlantButton" type="Button" parent="CanvasLayer/Background/VBoxContainer"]
 layout_mode = 2
 text = "Planter"
 script = ExtResource("19_npp2p")
@@ -192,23 +184,30 @@ theme_override_constants/h_separation = 15
 theme_override_constants/v_separation = 20
 columns = 4
 
-[node name="Slot" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot1" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot"]
+[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot1"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot/Icon"]
+[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot1/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
 offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot1/Icon"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("17_i13kd")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot2" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
@@ -228,6 +227,13 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
+[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot2/Icon"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("17_i13kd")
+container_path = NodePath("../../../../VBoxContainer")
+
 [node name="Slot3" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
@@ -245,6 +251,13 @@ offset_top = 99.75
 offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot3/Icon"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("17_i13kd")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot4" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
@@ -264,6 +277,13 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
+[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot4/Icon"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("17_i13kd")
+container_path = NodePath("../../../../VBoxContainer")
+
 [node name="Slot5" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
@@ -281,6 +301,13 @@ offset_top = 99.75
 offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot5/Icon"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("17_i13kd")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot6" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
@@ -300,6 +327,13 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
+[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot6/Icon"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("17_i13kd")
+container_path = NodePath("../../../../VBoxContainer")
+
 [node name="Slot7" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
@@ -317,6 +351,13 @@ offset_top = 99.75
 offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot7/Icon"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("17_i13kd")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot8" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
@@ -336,6 +377,13 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
+[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot8/Icon"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("17_i13kd")
+container_path = NodePath("../../../../VBoxContainer")
+
 [node name="Slot9" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
@@ -353,6 +401,13 @@ offset_top = 99.75
 offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot9/Icon"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("17_i13kd")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot10" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
@@ -372,6 +427,13 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
+[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot10/Icon"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("17_i13kd")
+container_path = NodePath("../../../../VBoxContainer")
+
 [node name="Slot11" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
@@ -389,6 +451,13 @@ offset_top = 99.75
 offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot11/Icon"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("17_i13kd")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot12" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
@@ -408,6 +477,37 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[connection signal="pressed" from="CanvasLayer/Background/Button" to="CanvasLayer/Background/Button" method="_on_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/Button/VBoxContainer/DeleteButton" to="CanvasLayer/Background/Button/VBoxContainer/DeleteButton" method="_on_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/Button/VBoxContainer/PlantButton" to="CanvasLayer/Background/Button/VBoxContainer/PlantButton" method="_on_pressed"]
+[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot12/Icon"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("17_i13kd")
+container_path = NodePath("../../../../VBoxContainer")
+
+[connection signal="pressed" from="CanvasLayer/Background/VBoxContainer/DeleteButton" to="CanvasLayer" method="update_ui"]
+[connection signal="pressed" from="CanvasLayer/Background/VBoxContainer/DeleteButton" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/VBoxContainer/PlantButton" to="CanvasLayer/Background/VBoxContainer/PlantButton" method="_on_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot1/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot1/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot1/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot2/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot2/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot2/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot3/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot3/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot3/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot4/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot4/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot4/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot5/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot5/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot5/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot6/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot6/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot6/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot7/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot7/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot7/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot8/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot8/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot8/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot9/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot9/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot9/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot10/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot10/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot10/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot11/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot11/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot11/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot12/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot12/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot12/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]

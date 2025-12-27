@@ -24,7 +24,7 @@ func add_item(item : ItemData) -> bool :
 		stacks.append(new_stack)
 	inventory_changed.emit()
 	return true 
-			
+
 func remove_item(item : ItemData, amount : int) -> bool : 
 	var remaining : int = amount
 	for indice in range(stacks.size() - 1, -1, -1) : 
@@ -39,13 +39,17 @@ func remove_item(item : ItemData, amount : int) -> bool :
 				inventory_changed.emit()
 				return true
 	return false
-	
-	
+
 func remove_item_from_index(index : int) -> bool : 
-	print("je passe ici ?")
+	print(index)
+	if stacks.size() == 0 :
+		return false
+	if (index >= stacks.size()):
+		return false
 	if stacks[index].quantity > 0 : 
 		stacks[index].quantity -= 1
 		if stacks[index].quantity == 0 : 
 			stacks.remove_at(index)
+		inventory_changed.emit()
 		return true
 	return false 

@@ -9,5 +9,5 @@ item_identifier = "gpatate"
 item_name = "Graine de patate"
 description = "Une graine de patate"
 texture = ExtResource("2_5wklr")
-quantity = 5
+quantity = 10
 max_stack = 10
