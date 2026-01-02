@@ -1,0 +1,78 @@
+[gd_scene load_steps=15 format=3 uid="uid://dhogkbx7katqr"]
+
+[ext_resource type="Script" uid="uid://dd2aqhdsynlp6" path="res://model/Player.gd" id="1_umvch"]
+[ext_resource type="Script" uid="uid://7f8b1ox2oqjq" path="res://model/Movement.gd" id="2_5av31"]
+[ext_resource type="Script" uid="uid://dcqopobj04lba" path="res://Controller/InputKeyboard.gd" id="3_3vvc7"]
+[ext_resource type="Texture2D" uid="uid://ga0exgarlo2t" path="res://resources/Rabbit/Carefull/4 #2.png" id="4_6ic4x"]
+[ext_resource type="Texture2D" uid="uid://bgvxx2cp1753c" path="res://resources/Rabbit/Carefull/5 #2.png" id="5_hajwg"]
+[ext_resource type="Texture2D" uid="uid://brcdeiulcr5r" path="res://resources/Rabbit/Carefull/6 #2.png" id="6_7eqbn"]
+[ext_resource type="Texture2D" uid="uid://b4oh6pvhrbgux" path="res://resources/Rabbit/Walk/1 #1.png" id="7_olw23"]
+[ext_resource type="Texture2D" uid="uid://pwoy2p0cgi4u" path="res://resources/Rabbit/Walk/2 #1.png" id="8_pqtas"]
+[ext_resource type="Texture2D" uid="uid://do83n21kc7pyu" path="res://resources/Rabbit/Walk/3 #1.png" id="9_ypp2c"]
+[ext_resource type="Texture2D" uid="uid://cpb7kmuda4bk" path="res://resources/Rabbit/Walk/4 #1.png" id="10_3fyl4"]
+[ext_resource type="Texture2D" uid="uid://b4v2g101m6mt3" path="res://resources/Rabbit/Walk/5 #1.png" id="11_70frn"]
+[ext_resource type="Texture2D" uid="uid://dtsfpgeckfveh" path="res://resources/Rabbit/Walk/6 #1.png" id="12_2iyu0"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fa62s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_6ic4x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hajwg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7eqbn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hajwg")
+}],
+"loop": true,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_olw23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_pqtas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ypp2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_3fyl4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_70frn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_2iyu0")
+}],
+"loop": true,
+"name": &"Walk",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_qm3n0"]
+radius = 21.0
+height = 68.0
+
+[node name="MainCharacter" type="CharacterBody2D" groups=["player"]]
+script = ExtResource("1_umvch")
+
+[node name="Movement" type="Node" parent="."]
+script = ExtResource("2_5av31")
+
+[node name="InputController" type="Node" parent="."]
+script = ExtResource("3_3vvc7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_fa62s")
+animation = &"Idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(6, 54)
+shape = SubResource("CapsuleShape2D_qm3n0")

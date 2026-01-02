@@ -1,11 +1,14 @@
-[gd_scene load_steps=3 format=3 uid="uid://cumnpryvua8lu"]
+[gd_scene load_steps=6 format=3 uid="uid://cumnpryvua8lu"]
 
 [ext_resource type="Script" uid="uid://c2hqnwo6fpo2r" path="res://UI/InventoryUI.gd" id="1_dewil"]
+[ext_resource type="Script" uid="uid://c0tks70hmt5qe" path="res://Controller/Buttons/DeleteButton.gd" id="2_f42xq"]
+[ext_resource type="Script" uid="uid://dw88myg12wkhf" path="res://Controller/Buttons/PlantButton.gd" id="3_ycce7"]
+[ext_resource type="Script" uid="uid://cmlmfqlxnprxb" path="res://Controller/Buttons/SlotButton.gd" id="4_emrju"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pouvr"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5cnia"]
 bg_color = Color(0.4783976, 0.6376453, 0.6174382, 0.3764706)
 
-[node name="Menu" type="CanvasLayer"]
+[node name="HUD" type="CanvasLayer"]
 script = ExtResource("1_dewil")
 
 [node name="Background" type="Panel" parent="."]
@@ -18,10 +21,28 @@ anchor_bottom = 0.5
 offset_left = -232.25
 offset_top = -162.5
 offset_right = 232.25
-offset_bottom = 162.5
+offset_bottom = 205.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_pouvr")
+theme_override_styles/panel = SubResource("StyleBoxFlat_5cnia")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Background"]
+visible = false
+layout_mode = 0
+offset_left = -115.75
+offset_top = -35.5
+offset_right = -25.75
+offset_bottom = 30.5
+
+[node name="DeleteButton" type="Button" parent="Background/VBoxContainer"]
+layout_mode = 2
+text = "Supprimer"
+script = ExtResource("2_f42xq")
+
+[node name="PlantButton" type="Button" parent="Background/VBoxContainer"]
+layout_mode = 2
+text = "Planter"
+script = ExtResource("3_ycce7")
 
 [node name="GridContainer" type="GridContainer" parent="Background"]
 layout_mode = 1
@@ -36,126 +57,358 @@ offset_right = 217.5
 offset_bottom = 155.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/h_separation = 11
-theme_override_constants/v_separation = 5
+theme_override_constants/h_separation = 15
+theme_override_constants/v_separation = 20
 columns = 4
 
-[node name="Slot" type="PanelContainer" parent="Background/GridContainer"]
+[node name="Slot1" type="PanelContainer" parent="Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
+size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot"]
+[node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot1"]
 layout_mode = 2
+expand_mode = 1
+stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="Background/GridContainer/Slot"]
-layout_mode = 2
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot1/Icon"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 99.75
+offset_right = 100.5
+offset_bottom = 122.75
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Background/GridContainer/Slot1/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("4_emrju")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot2" type="PanelContainer" parent="Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
+size_flags_horizontal = 4
 
 [node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot2"]
 layout_mode = 2
+expand_mode = 1
+stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="Background/GridContainer/Slot2"]
-layout_mode = 2
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot2/Icon"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 99.75
+offset_right = 100.5
+offset_bottom = 122.75
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Background/GridContainer/Slot2/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("4_emrju")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot3" type="PanelContainer" parent="Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
+size_flags_horizontal = 4
 
 [node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot3"]
 layout_mode = 2
+expand_mode = 1
+stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="Background/GridContainer/Slot3"]
-layout_mode = 2
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot3/Icon"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 99.75
+offset_right = 100.5
+offset_bottom = 122.75
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Background/GridContainer/Slot3/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("4_emrju")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot4" type="PanelContainer" parent="Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
+size_flags_horizontal = 4
 
 [node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot4"]
 layout_mode = 2
+expand_mode = 1
+stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="Background/GridContainer/Slot4"]
-layout_mode = 2
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot4/Icon"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 99.75
+offset_right = 100.5
+offset_bottom = 122.75
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Background/GridContainer/Slot4/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("4_emrju")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot5" type="PanelContainer" parent="Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
+size_flags_horizontal = 4
 
 [node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot5"]
 layout_mode = 2
+expand_mode = 1
+stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="Background/GridContainer/Slot5"]
-layout_mode = 2
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot5/Icon"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 99.75
+offset_right = 100.5
+offset_bottom = 122.75
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Background/GridContainer/Slot5/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("4_emrju")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot6" type="PanelContainer" parent="Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
+size_flags_horizontal = 4
 
 [node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot6"]
 layout_mode = 2
+expand_mode = 1
+stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="Background/GridContainer/Slot6"]
-layout_mode = 2
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot6/Icon"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 99.75
+offset_right = 100.5
+offset_bottom = 122.75
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Background/GridContainer/Slot6/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("4_emrju")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot7" type="PanelContainer" parent="Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
+size_flags_horizontal = 4
 
 [node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot7"]
 layout_mode = 2
+expand_mode = 1
+stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="Background/GridContainer/Slot7"]
-layout_mode = 2
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot7/Icon"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 99.75
+offset_right = 100.5
+offset_bottom = 122.75
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Background/GridContainer/Slot7/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("4_emrju")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot8" type="PanelContainer" parent="Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
+size_flags_horizontal = 4
 
 [node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot8"]
 layout_mode = 2
+expand_mode = 1
+stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="Background/GridContainer/Slot8"]
-layout_mode = 2
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot8/Icon"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 99.75
+offset_right = 100.5
+offset_bottom = 122.75
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Background/GridContainer/Slot8/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("4_emrju")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot9" type="PanelContainer" parent="Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
+size_flags_horizontal = 4
 
 [node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot9"]
 layout_mode = 2
+expand_mode = 1
+stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="Background/GridContainer/Slot9"]
-layout_mode = 2
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot9/Icon"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 99.75
+offset_right = 100.5
+offset_bottom = 122.75
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Background/GridContainer/Slot9/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("4_emrju")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot10" type="PanelContainer" parent="Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
+size_flags_horizontal = 4
 
 [node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot10"]
 layout_mode = 2
+expand_mode = 1
+stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="Background/GridContainer/Slot10"]
-layout_mode = 2
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot10/Icon"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 99.75
+offset_right = 100.5
+offset_bottom = 122.75
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Background/GridContainer/Slot10/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("4_emrju")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot11" type="PanelContainer" parent="Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
+size_flags_horizontal = 4
 
 [node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot11"]
 layout_mode = 2
+expand_mode = 1
+stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="Background/GridContainer/Slot11"]
-layout_mode = 2
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot11/Icon"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 99.75
+offset_right = 100.5
+offset_bottom = 122.75
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Background/GridContainer/Slot11/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("4_emrju")
+container_path = NodePath("../../../../VBoxContainer")
 
 [node name="Slot12" type="PanelContainer" parent="Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
+size_flags_horizontal = 4
 
 [node name="Icon" type="TextureRect" parent="Background/GridContainer/Slot12"]
 layout_mode = 2
+expand_mode = 1
+stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="Background/GridContainer/Slot12"]
-layout_mode = 2
+[node name="Quantity" type="Label" parent="Background/GridContainer/Slot12/Icon"]
+layout_mode = 0
+offset_left = 0.5
+offset_top = 99.75
+offset_right = 100.5
+offset_bottom = 122.75
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="Background/GridContainer/Slot12/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("4_emrju")
+container_path = NodePath("../../../../VBoxContainer")
+
+[connection signal="pressed" from="Background/VBoxContainer/DeleteButton" to="." method="update_ui"]
+[connection signal="pressed" from="Background/VBoxContainer/DeleteButton" to="Background/VBoxContainer/DeleteButton" method="_on_pressed"]
+[connection signal="pressed" from="Background/VBoxContainer/PlantButton" to="Background/VBoxContainer/PlantButton" method="_on_pressed"]
+[connection signal="pressed" from="Background/GridContainer/Slot1/Icon/Button" to="Background/GridContainer/Slot1/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="Background/GridContainer/Slot1/Icon/Button" to="Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="Background/GridContainer/Slot2/Icon/Button" to="Background/GridContainer/Slot2/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="Background/GridContainer/Slot2/Icon/Button" to="Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="Background/GridContainer/Slot3/Icon/Button" to="Background/GridContainer/Slot3/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="Background/GridContainer/Slot3/Icon/Button" to="Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="Background/GridContainer/Slot4/Icon/Button" to="Background/GridContainer/Slot4/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="Background/GridContainer/Slot4/Icon/Button" to="Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="Background/GridContainer/Slot5/Icon/Button" to="Background/GridContainer/Slot5/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="Background/GridContainer/Slot5/Icon/Button" to="Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="Background/GridContainer/Slot6/Icon/Button" to="Background/GridContainer/Slot6/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="Background/GridContainer/Slot6/Icon/Button" to="Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="Background/GridContainer/Slot7/Icon/Button" to="Background/GridContainer/Slot7/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="Background/GridContainer/Slot7/Icon/Button" to="Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="Background/GridContainer/Slot8/Icon/Button" to="Background/GridContainer/Slot8/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="Background/GridContainer/Slot8/Icon/Button" to="Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="Background/GridContainer/Slot9/Icon/Button" to="Background/GridContainer/Slot9/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="Background/GridContainer/Slot9/Icon/Button" to="Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="Background/GridContainer/Slot10/Icon/Button" to="Background/GridContainer/Slot10/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="Background/GridContainer/Slot10/Icon/Button" to="Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="Background/GridContainer/Slot11/Icon/Button" to="Background/GridContainer/Slot11/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="Background/GridContainer/Slot11/Icon/Button" to="Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="Background/GridContainer/Slot12/Icon/Button" to="Background/GridContainer/Slot12/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="Background/GridContainer/Slot12/Icon/Button" to="Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]

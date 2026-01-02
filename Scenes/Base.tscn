@@ -1,4 +1,4 @@
-[gd_scene load_steps=24 format=3 uid="uid://cvtptgoihk8th"]
+[gd_scene load_steps=30 format=4 uid="uid://cvtptgoihk8th"]
 
 [ext_resource type="Script" uid="uid://dd2aqhdsynlp6" path="res://model/Player.gd" id="1_bu7ni"]
 [ext_resource type="Script" uid="uid://7f8b1ox2oqjq" path="res://model/Movement.gd" id="2_ao7t0"]
@@ -19,6 +19,8 @@
 [ext_resource type="Script" uid="uid://cmlmfqlxnprxb" path="res://Controller/Buttons/SlotButton.gd" id="17_i13kd"]
 [ext_resource type="Script" uid="uid://c0tks70hmt5qe" path="res://Controller/Buttons/DeleteButton.gd" id="18_00u7g"]
 [ext_resource type="Script" uid="uid://dw88myg12wkhf" path="res://Controller/Buttons/PlantButton.gd" id="19_npp2p"]
+[ext_resource type="Script" uid="uid://jt1kgucj5oq" path="res://Scenes/Crop.gd" id="20_npp2p"]
+[ext_resource type="Texture2D" uid="uid://dj0tn4rub8enf" path="res://resources/Sprite/tiles.png" id="21_ryx0w"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_irw1j"]
 animations = [{
@@ -72,6 +74,501 @@ size = Vector2(61, 61)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ao7t0"]
 bg_color = Color(0.4783976, 0.6376453, 0.6174382, 0.3764706)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pppw0"]
+texture = ExtResource("21_ryx0w")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+16:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+16:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+16:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+16:3/0 = 0
+17:3/0 = 0
+18:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+9:5/0/custom_data_0 = true
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+16:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+16:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
+19:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
+13:7/0 = 0
+14:7/0 = 0
+16:7/0 = 0
+17:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+16:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+16:9/0 = 0
+17:9/0 = 0
+18:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+12:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+16:10/0 = 0
+17:10/0 = 0
+18:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+12:11/0 = 0
+13:11/0 = 0
+14:11/0 = 0
+16:11/0 = 0
+17:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+5:12/0 = 0
+6:12/0 = 0
+9:12/0 = 0
+10:12/0 = 0
+12:12/0 = 0
+13:12/0 = 0
+14:12/0 = 0
+16:12/0 = 0
+17:12/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_12vds"]
+tile_size = Vector2i(64, 64)
+custom_data_layer_0/name = "plantable"
+custom_data_layer_0/type = 1
+sources/0 = SubResource("TileSetAtlasSource_pppw0")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_66e50"]
+texture = ExtResource("21_ryx0w")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+16:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+16:1/0 = 0
+17:1/0 = 0
+18:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+16:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+16:3/0 = 0
+17:3/0 = 0
+18:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+16:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+16:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+16:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
+19:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
+13:7/0 = 0
+14:7/0 = 0
+16:7/0 = 0
+17:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+16:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+16:9/0 = 0
+17:9/0 = 0
+18:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+12:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+16:10/0 = 0
+17:10/0 = 0
+18:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+12:11/0 = 0
+13:11/0 = 0
+14:11/0 = 0
+16:11/0 = 0
+17:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+5:12/0 = 0
+6:12/0 = 0
+9:12/0 = 0
+10:12/0 = 0
+12:12/0 = 0
+13:12/0 = 0
+14:12/0 = 0
+16:12/0 = 0
+17:12/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_xsobc"]
+tile_size = Vector2i(64, 64)
+sources/0 = SubResource("TileSetAtlasSource_66e50")
 
 [node name="Base" type="Node2D"]
 
@@ -131,10 +628,10 @@ texture = ExtResource("14_4v1vr")
 position = Vector2(0.5, -0.5)
 shape = SubResource("RectangleShape2D_27lr6")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="HUD" type="CanvasLayer" parent="."]
 script = ExtResource("16_2l6ga")
 
-[node name="Background" type="Panel" parent="CanvasLayer"]
+[node name="Background" type="Panel" parent="HUD"]
 custom_minimum_size = Vector2(100, 0)
 anchors_preset = 8
 anchor_left = 0.5
@@ -149,7 +646,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_ao7t0")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Background"]
+[node name="VBoxContainer" type="VBoxContainer" parent="HUD/Background"]
 visible = false
 layout_mode = 0
 offset_left = -115.75
@@ -157,17 +654,17 @@ offset_top = -35.5
 offset_right = -25.75
 offset_bottom = 30.5
 
-[node name="DeleteButton" type="Button" parent="CanvasLayer/Background/VBoxContainer"]
+[node name="DeleteButton" type="Button" parent="HUD/Background/VBoxContainer"]
 layout_mode = 2
 text = "Supprimer"
 script = ExtResource("18_00u7g")
 
-[node name="PlantButton" type="Button" parent="CanvasLayer/Background/VBoxContainer"]
+[node name="PlantButton" type="Button" parent="HUD/Background/VBoxContainer"]
 layout_mode = 2
 text = "Planter"
 script = ExtResource("19_npp2p")
 
-[node name="GridContainer" type="GridContainer" parent="CanvasLayer/Background"]
+[node name="GridContainer" type="GridContainer" parent="HUD/Background"]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -184,17 +681,17 @@ theme_override_constants/h_separation = 15
 theme_override_constants/v_separation = 20
 columns = 4
 
-[node name="Slot1" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot1" type="PanelContainer" parent="HUD/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot1"]
+[node name="Icon" type="TextureRect" parent="HUD/Background/GridContainer/Slot1"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot1/Icon"]
+[node name="Quantity" type="Label" parent="HUD/Background/GridContainer/Slot1/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
@@ -202,24 +699,26 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot1/Icon"]
+[node name="Button" type="Button" parent="HUD/Background/GridContainer/Slot1/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("17_i13kd")
 container_path = NodePath("../../../../VBoxContainer")
 
-[node name="Slot2" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot2" type="PanelContainer" parent="HUD/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot2"]
+[node name="Icon" type="TextureRect" parent="HUD/Background/GridContainer/Slot2"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot2/Icon"]
+[node name="Quantity" type="Label" parent="HUD/Background/GridContainer/Slot2/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
@@ -227,24 +726,26 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot2/Icon"]
+[node name="Button" type="Button" parent="HUD/Background/GridContainer/Slot2/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("17_i13kd")
 container_path = NodePath("../../../../VBoxContainer")
 
-[node name="Slot3" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot3" type="PanelContainer" parent="HUD/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot3"]
+[node name="Icon" type="TextureRect" parent="HUD/Background/GridContainer/Slot3"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot3/Icon"]
+[node name="Quantity" type="Label" parent="HUD/Background/GridContainer/Slot3/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
@@ -252,24 +753,26 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot3/Icon"]
+[node name="Button" type="Button" parent="HUD/Background/GridContainer/Slot3/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("17_i13kd")
 container_path = NodePath("../../../../VBoxContainer")
 
-[node name="Slot4" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot4" type="PanelContainer" parent="HUD/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot4"]
+[node name="Icon" type="TextureRect" parent="HUD/Background/GridContainer/Slot4"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot4/Icon"]
+[node name="Quantity" type="Label" parent="HUD/Background/GridContainer/Slot4/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
@@ -277,24 +780,26 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot4/Icon"]
+[node name="Button" type="Button" parent="HUD/Background/GridContainer/Slot4/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("17_i13kd")
 container_path = NodePath("../../../../VBoxContainer")
 
-[node name="Slot5" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot5" type="PanelContainer" parent="HUD/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot5"]
+[node name="Icon" type="TextureRect" parent="HUD/Background/GridContainer/Slot5"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot5/Icon"]
+[node name="Quantity" type="Label" parent="HUD/Background/GridContainer/Slot5/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
@@ -302,24 +807,26 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot5/Icon"]
+[node name="Button" type="Button" parent="HUD/Background/GridContainer/Slot5/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("17_i13kd")
 container_path = NodePath("../../../../VBoxContainer")
 
-[node name="Slot6" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot6" type="PanelContainer" parent="HUD/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot6"]
+[node name="Icon" type="TextureRect" parent="HUD/Background/GridContainer/Slot6"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot6/Icon"]
+[node name="Quantity" type="Label" parent="HUD/Background/GridContainer/Slot6/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
@@ -327,24 +834,26 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot6/Icon"]
+[node name="Button" type="Button" parent="HUD/Background/GridContainer/Slot6/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("17_i13kd")
 container_path = NodePath("../../../../VBoxContainer")
 
-[node name="Slot7" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot7" type="PanelContainer" parent="HUD/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot7"]
+[node name="Icon" type="TextureRect" parent="HUD/Background/GridContainer/Slot7"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot7/Icon"]
+[node name="Quantity" type="Label" parent="HUD/Background/GridContainer/Slot7/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
@@ -352,24 +861,26 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot7/Icon"]
+[node name="Button" type="Button" parent="HUD/Background/GridContainer/Slot7/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("17_i13kd")
 container_path = NodePath("../../../../VBoxContainer")
 
-[node name="Slot8" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot8" type="PanelContainer" parent="HUD/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot8"]
+[node name="Icon" type="TextureRect" parent="HUD/Background/GridContainer/Slot8"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot8/Icon"]
+[node name="Quantity" type="Label" parent="HUD/Background/GridContainer/Slot8/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
@@ -377,24 +888,26 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot8/Icon"]
+[node name="Button" type="Button" parent="HUD/Background/GridContainer/Slot8/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("17_i13kd")
 container_path = NodePath("../../../../VBoxContainer")
 
-[node name="Slot9" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot9" type="PanelContainer" parent="HUD/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot9"]
+[node name="Icon" type="TextureRect" parent="HUD/Background/GridContainer/Slot9"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot9/Icon"]
+[node name="Quantity" type="Label" parent="HUD/Background/GridContainer/Slot9/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
@@ -402,24 +915,26 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot9/Icon"]
+[node name="Button" type="Button" parent="HUD/Background/GridContainer/Slot9/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("17_i13kd")
 container_path = NodePath("../../../../VBoxContainer")
 
-[node name="Slot10" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot10" type="PanelContainer" parent="HUD/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot10"]
+[node name="Icon" type="TextureRect" parent="HUD/Background/GridContainer/Slot10"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot10/Icon"]
+[node name="Quantity" type="Label" parent="HUD/Background/GridContainer/Slot10/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
@@ -427,24 +942,26 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot10/Icon"]
+[node name="Button" type="Button" parent="HUD/Background/GridContainer/Slot10/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("17_i13kd")
 container_path = NodePath("../../../../VBoxContainer")
 
-[node name="Slot11" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot11" type="PanelContainer" parent="HUD/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot11"]
+[node name="Icon" type="TextureRect" parent="HUD/Background/GridContainer/Slot11"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot11/Icon"]
+[node name="Quantity" type="Label" parent="HUD/Background/GridContainer/Slot11/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
@@ -452,24 +969,26 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot11/Icon"]
+[node name="Button" type="Button" parent="HUD/Background/GridContainer/Slot11/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("17_i13kd")
 container_path = NodePath("../../../../VBoxContainer")
 
-[node name="Slot12" type="PanelContainer" parent="CanvasLayer/Background/GridContainer"]
+[node name="Slot12" type="PanelContainer" parent="HUD/Background/GridContainer"]
 custom_minimum_size = Vector2(100, 100)
 layout_mode = 2
 size_flags_horizontal = 4
 
-[node name="Icon" type="TextureRect" parent="CanvasLayer/Background/GridContainer/Slot12"]
+[node name="Icon" type="TextureRect" parent="HUD/Background/GridContainer/Slot12"]
 layout_mode = 2
 expand_mode = 1
 stretch_mode = 4
 
-[node name="Quantity" type="Label" parent="CanvasLayer/Background/GridContainer/Slot12/Icon"]
+[node name="Quantity" type="Label" parent="HUD/Background/GridContainer/Slot12/Icon"]
 layout_mode = 0
 offset_left = 0.5
 offset_top = 99.75
@@ -477,37 +996,55 @@ offset_right = 100.5
 offset_bottom = 122.75
 horizontal_alignment = 1
 
-[node name="Button" type="Button" parent="CanvasLayer/Background/GridContainer/Slot12/Icon"]
+[node name="Button" type="Button" parent="HUD/Background/GridContainer/Slot12/Icon"]
+modulate = Color(0, 0, 0, 0)
+self_modulate = Color(0, 0, 0, 0)
 layout_mode = 0
 offset_right = 100.0
 offset_bottom = 100.0
 script = ExtResource("17_i13kd")
 container_path = NodePath("../../../../VBoxContainer")
 
-[connection signal="pressed" from="CanvasLayer/Background/VBoxContainer/DeleteButton" to="CanvasLayer" method="update_ui"]
-[connection signal="pressed" from="CanvasLayer/Background/VBoxContainer/DeleteButton" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/VBoxContainer/PlantButton" to="CanvasLayer/Background/VBoxContainer/PlantButton" method="_on_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot1/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot1/Icon/Button" method="_on_pressed"]
-[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot1/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot2/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot2/Icon/Button" method="_on_pressed"]
-[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot2/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot3/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot3/Icon/Button" method="_on_pressed"]
-[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot3/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot4/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot4/Icon/Button" method="_on_pressed"]
-[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot4/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot5/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot5/Icon/Button" method="_on_pressed"]
-[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot5/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot6/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot6/Icon/Button" method="_on_pressed"]
-[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot6/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot7/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot7/Icon/Button" method="_on_pressed"]
-[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot7/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot8/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot8/Icon/Button" method="_on_pressed"]
-[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot8/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot9/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot9/Icon/Button" method="_on_pressed"]
-[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot9/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot10/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot10/Icon/Button" method="_on_pressed"]
-[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot10/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot11/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot11/Icon/Button" method="_on_pressed"]
-[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot11/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
-[connection signal="pressed" from="CanvasLayer/Background/GridContainer/Slot12/Icon/Button" to="CanvasLayer/Background/GridContainer/Slot12/Icon/Button" method="_on_pressed"]
-[connection signal="slot_pressed" from="CanvasLayer/Background/GridContainer/Slot12/Icon/Button" to="CanvasLayer/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[node name="Crop" type="Node2D" parent="."]
+script = ExtResource("20_npp2p")
+
+[node name="Sprite" type="Sprite2D" parent="Crop"]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("14_4v1vr")
+
+[node name="ground" type="TileMapLayer" parent="."]
+z_index = -1
+tile_map_data = PackedByteArray("AAABAP7/AAAEAAUAAAABAP3/AAAEAAUAAAAAAP7/AAAEAAUAAAAEAAAAAAAEAAUAAAAAAAAAAAAEAAUAAAAAAP//AAAEAAUAAAABAP//AAAEAAUAAAAGAAAAAAAEAAUAAAAEAP3/AAAEAAUAAAAEAP7/AAAEAAUAAAAFAP7/AAAEAAUAAAAGAP7/AAAEAAUAAAACAP3/AAAEAAUAAAACAP7/AAAEAAUAAAACAP//AAAEAAUAAAADAP3/AAAEAAUAAAADAP7/AAAEAAUAAAADAP//AAAEAAUAAAAGAP//AAAEAAUAAAAFAP//AAAEAAUAAAAEAP//AAAEAAUAAAADAAAAAAAFAAUAAAACAAAAAAAEAAUAAAABAAAAAAAFAAUAAAAFAAAAAAAFAAUAAAAHAAQAAAAFAAUAAAAHAAUAAAAFAAYAAAAGAAUAAAAEAAYAAAAFAAUAAAAFAAYAAAAEAAUAAAAEAAYAAAADAAUAAAAFAAYAAAACAAUAAAAEAAYAAAABAAQAAAAFAAUAAAAAAAQAAAAEAAUAAAD//wQAAAAFAAUAAAD+/wQAAAAEAAUAAAD9/wQAAAAFAAUAAAD8/wQAAAAEAAUAAAD8/wMAAAAEAAYAAAD7/wMAAAAFAAYAAAD7/wIAAAAFAAUAAAD7/wEAAAAFAAYAAAD8/wEAAAAEAAYAAAD9/wAAAAAFAAUAAAD+/wAAAAAEAAUAAAD//wAAAAAFAAUAAAD/////AAAEAAUAAAAHAP//AAAEAAUAAAAIAP//AAAEAAUAAAAJAP//AAAEAAUAAAAKAAAAAAAEAAUAAAAJAAEAAAAFAAYAAAAIAAEAAAAEAAYAAAAHAAEAAAAFAAYAAAAGAAEAAAAEAAYAAAAFAAEAAAAFAAYAAAAEAAIAAAAEAAUAAAADAAIAAAAFAAUAAAADAAMAAAAFAAYAAAACAAMAAAAJAAUAAAD//wIAAAAFAAUAAAD//wMAAAAFAAYAAAD//wUAAAAFAAYAAAD//wYAAAAFAAUAAAD//wcAAAAFAAYAAAAAAAgAAAAEAAUAAAABAAkAAAAFAAYAAAACAAkAAAAEAAYAAAADAAkAAAAFAAYAAAAEAAkAAAAEAAYAAAAFAAkAAAAFAAYAAAAGAAkAAAAEAAYAAAAHAAkAAAAFAAYAAAAIAAkAAAAEAAYAAAAJAAkAAAAFAAYAAAAKAAkAAAAEAAYAAAALAAkAAAAFAAYAAAAMAAgAAAAEAAUAAAANAAgAAAAFAAUAAAAOAAgAAAAEAAUAAAAPAAgAAAAFAAUAAAAPAAcAAAAFAAYAAAAQAAcAAAAEAAYAAAAOAAYAAAAEAAUAAAANAAYAAAAFAAUAAAAMAAYAAAAEAAUAAAALAAYAAAAFAAUAAAAKAAYAAAAEAAUAAAAJAAYAAAAFAAUAAAAIAAUAAAAEAAYAAAABAAUAAAAFAAYAAAAAAAUAAAAEAAYAAAD+/wUAAAAEAAYAAAD9/wUAAAAFAAYAAAD8/wYAAAAEAAUAAAD7/wYAAAAEAAUAAAACAAQAAAAEAAUAAAADAAQAAAAFAAUAAAAEAAQAAAAEAAUAAAAFAAQAAAAFAAUAAAAGAAMAAAAEAAYAAAAHAAMAAAAFAAYAAAAIAAMAAAAEAAYAAAAJAAMAAAAFAAYAAAAKAAMAAAAEAAYAAAALAAIAAAAFAAUAAAAMAAIAAAAEAAUAAAANAAIAAAAFAAUAAAAOAAIAAAAEAAUAAAAMAAMAAAAEAAYAAAALAAMAAAAFAAYAAAAIAAQAAAAEAAUAAAAGAAQAAAAEAAUAAAD8/wUAAAAEAAYAAAD6/wYAAAAEAAUAAAD5/wYAAAAEAAUAAAD5/wUAAAAEAAUAAAD6/wUAAAAEAAUAAAD7/wQAAAAEAAUAAAD+/wMAAAAJAAUAAAAAAAMAAAAEAAUAAAABAAMAAAAEAAUAAAACAAIAAAAEAAUAAAAFAAIAAAAFAAUAAAALAAAAAAAFAAUAAAAMAAAAAAAEAAUAAAANAAAAAAAFAAUAAAALAAEAAAAFAAYAAAAKAAEAAAAEAAYAAAAHAAIAAAAFAAUAAAAGAAIAAAAEAAUAAAD9/wMAAAAFAAYAAAD8/wIAAAAJAAUAAAD9/wIAAAAFAAUAAAD+/wIAAAAEAAUAAAD//wEAAAAFAAYAAAAAAAEAAAAEAAYAAAD+/wEAAAAEAAYAAAD9/wEAAAAFAAYAAAD6/wIAAAAEAAUAAAD5/wIAAAAEAAUAAAAHAP7/AAAEAAUAAAADAAEAAAAFAAYAAAACAAEAAAAEAAYAAAABAAIAAAAEAAUAAAAAAAIAAAAEAAUAAAD6/wQAAAAEAAUAAAAHAP3/AAAEAAUAAAAIAP3/AAAEAAUAAAAJAP3/AAAEAAUAAAAJAP7/AAAEAAUAAAAIAP7/AAAEAAUAAAAEAAEAAAAEAAYAAAD7/wcAAAAEAAUAAAD6/wcAAAAEAAUAAAAKAP3/AAAEAAUAAAALAPz/AAAEAAUAAAD7/wUAAAAEAAUAAAABAAEAAAAFAAYAAAAGAP3/AAAEAAUAAAD9/wYAAAAEAAUAAAD8/wcAAAAEAAUAAAD7/wgAAAAEAAUAAAD6/wkAAAAEAAUAAAD5/wkAAAAEAAUAAAAKAPz/AAAEAAUAAAAMAPz/AAAEAAUAAAAHAAAAAAAFAAUAAAAEAAMAAAAEAAYAAAACAAYAAAAEAAUAAAABAAcAAAAFAAYAAAD//wkAAAAFAAYAAAD+/wkAAAAEAAYAAAD//wgAAAAFAAUAAAAIAAAAAAAEAAUAAAAFAAYAAAAFAAUAAAAEAAcAAAAEAAYAAAAEAAgAAAAEAAUAAAAFAAcAAAAFAAYAAAAJAAIAAAAFAAUAAAAMAP//AAAEAAUAAAAMAP7/AAAEAAUAAAAKAAIAAAAEAAUAAAAJAAQAAAAFAAUAAAAIAAYAAAAEAAUAAAAHAAcAAAAFAAYAAAAHAAgAAAAFAAUAAAAGAAgAAAAEAAUAAAAIAAcAAAAEAAYAAAAJAAUAAAAFAAYAAAAKAAQAAAAEAAUAAAAJAAAAAAAFAAUAAAADAAYAAAAFAAUAAAADAAcAAAAFAAYAAAACAAcAAAAEAAYAAAAEAAYAAAAEAAUAAAAIAAIAAAAEAAUAAAABAAYAAAAFAAUAAAAAAAYAAAAEAAUAAAAAAAcAAAAEAAYAAAAFAAMAAAAFAAYAAAANAAMAAAAFAAYAAAAOAAMAAAAEAAYAAAAOAAQAAAAEAAUAAAANAAQAAAAFAAUAAAANAAUAAAAFAAYAAAAMAAUAAAAEAAYAAAAKAAcAAAAEAAYAAAAJAAgAAAAFAAUAAAAIAAgAAAAEAAUAAAAKAAgAAAAEAAUAAAALAAcAAAAFAAYAAAAOAAUAAAAEAAYAAAAPAAQAAAAFAAUAAAAQAAQAAAAEAAUAAAAIAAoAAAAEAAUAAAALAAgAAAAFAAUAAAAMAAcAAAAEAAYAAAAPAAYAAAAFAAUAAAAOAAcAAAAEAAYAAAANAAcAAAAFAAYAAAAPAAUAAAAFAAYAAAAMAAQAAAAEAAUAAAAQAAYAAAAEAAUAAAAQAAUAAAAEAAYAAAAQAAgAAAAEAAUAAAAQAAkAAAAEAAUAAAAOAAkAAAAEAAYAAAANAAkAAAAFAAYAAAAMAAkAAAAEAAYAAAAPAAkAAAAFAAYAAAADAAgAAAAFAAUAAAAFAAgAAAAFAAUAAAACAAgAAAAEAAUAAAABAAgAAAAFAAUAAAAAAAkAAAAEAAYAAAD9/wgAAAAFAAUAAAD8/wgAAAAEAAUAAAD+/wgAAAAEAAUAAAD9/wkAAAAFAAYAAAD8/wkAAAAEAAYAAAD7/wkAAAAEAAUAAAD+/wcAAAAEAAYAAAD9/wcAAAAEAAUAAAD+/wYAAAAEAAUAAAD6/wgAAAAEAAUAAAD5/wcAAAAEAAUAAAD5/wgAAAAEAAUAAAD4/wkAAAAEAAUAAAD4/wgAAAAEAAUAAAD4/wcAAAAEAAUAAAD4/wYAAAAEAAUAAAD4/wUAAAAEAAUAAAD4/wQAAAAEAAUAAAD4/wMAAAAEAAUAAAD4/wIAAAAEAAUAAAD3/wIAAAAEAAUAAAD3/wMAAAAEAAUAAAD5/wQAAAAEAAUAAAD5/wMAAAAEAAUAAAD6/wMAAAAEAAYAAAD6/wEAAAAEAAYAAAD5/wEAAAAEAAUAAAD7/wAAAAAFAAUAAAD8/wAAAAAEAAUAAAD6/wAAAAAEAAUAAAD7////AAAEAAUAAAD8////AAAEAAUAAAD9////AAAEAAUAAAD+////AAAEAAUAAAD5/wAAAAAEAAUAAAD5////AAAEAAUAAAD6////AAAEAAUAAAD///7/AAAEAAUAAAD5//7/AAAEAAUAAAD6//7/AAAEAAUAAAD7//7/AAAEAAUAAAD8//7/AAAEAAUAAAD9//7/AAAEAAUAAAD+//7/AAAEAAUAAAD///3/AAAEAAUAAAAAAP3/AAAEAAUAAAD7//3/AAAEAAUAAAD8//3/AAAEAAUAAAD9//3/AAAEAAUAAAD+//3/AAAEAAUAAAD6//3/AAAEAAUAAAAFAP3/AAAEAAUAAAALAP3/AAAEAAUAAAAKAP7/AAAEAAUAAAAKAP//AAAEAAUAAAALAP7/AAAEAAUAAAALAP//AAAEAAUAAAAMAAEAAAAEAAYAAAANAAEAAAAFAAYAAAAOAAEAAAAEAAUAAAANAP//AAAEAAUAAAANAP7/AAAEAAUAAAANAP3/AAAEAAUAAAANAPz/AAAEAAUAAAAPAAMAAAAFAAYAAAAPAAIAAAAFAAUAAAAPAAEAAAAEAAUAAAAPAAAAAAAEAAUAAAAPAP//AAAEAAUAAAAQAAMAAAAEAAUAAAAQAAIAAAAEAAUAAAAQAAEAAAAEAAUAAAAQAAAAAAAEAAUAAAAQAP//AAAEAAUAAAAQAP7/AAAEAAUAAAAPAP3/AAAEAAUAAAAPAP7/AAAEAAUAAAAOAP3/AAAEAAUAAAAOAP7/AAAEAAUAAAAOAP//AAAEAAUAAAAOAAAAAAAEAAUAAAAMAP3/AAAEAAUAAAAQAP3/AAAEAAUAAAAGAAYAAAAEAAUAAAAGAAcAAAAEAAYAAAAHAAYAAAAFAAUAAAAJAAcAAAAFAAYAAAAKAAUAAAAEAAYAAAALAAQAAAAFAAUAAAALAAUAAAAFAAYAAAAKAAoAAAAEAAUAAAAKAAsAAAAEAAYAAAALAAoAAAAFAAUAAAALAAsAAAAFAAYAAAAIAAsAAAAEAAYAAAAJAAoAAAAFAAUAAAAJAAsAAAAFAAYAAAAGAAoAAAAEAAUAAAAGAAsAAAAEAAYAAAAHAAoAAAAFAAUAAAAHAAsAAAAFAAYAAAARAAQAAAAFAAUAAAARAAUAAAAFAAYAAAARAAYAAAAFAAUAAAARAAcAAAAFAAYAAAD8/woAAAAEAAUAAAD8/wsAAAAEAAYAAAD9/woAAAAFAAUAAAD9/wsAAAAFAAYAAAD+/woAAAAEAAUAAAD+/wsAAAAEAAYAAAD//woAAAAFAAUAAAD//wsAAAAFAAYAAAAAAAoAAAAEAAUAAAAAAAsAAAAEAAYAAAABAAoAAAAFAAUAAAABAAsAAAAFAAYAAAACAAoAAAAEAAUAAAACAAsAAAAEAAYAAAADAAoAAAAFAAUAAAADAAsAAAAFAAYAAAAEAAoAAAAEAAUAAAAEAAsAAAAEAAYAAAAFAAoAAAAFAAUAAAAFAAsAAAAFAAYAAAAMAAoAAAAEAAUAAAAMAAsAAAAEAAYAAAANAAoAAAAFAAUAAAANAAsAAAAFAAYAAAAOAAoAAAAEAAUAAAAOAAsAAAAEAAYAAAAPAAoAAAAFAAUAAAAPAAsAAAAFAAYAAAD6/woAAAAEAAUAAAD6/wsAAAAEAAYAAAD7/woAAAAFAAUAAAD7/wsAAAAFAAYAAAD4/woAAAAEAAUAAAD4/wsAAAAEAAYAAAD5/woAAAAFAAUAAAD5/wsAAAAFAAYAAAA=")
+tile_set = SubResource("TileSet_12vds")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="ground"]
+tile_map_data = PackedByteArray("AAAAAAcAAAARAAAAAAAAAAgAAAARAAEAAAABAAcAAAALAAAAAAABAAgAAAALAAEAAAACAAcAAAAMAAAAAAACAAgAAAAMAAEAAAADAAcAAAANAAAAAAADAAgAAAANAAEAAAD//wcAAAAKAAAAAAD//wgAAAAKAAEAAAD8/wgAAAAQAAUAAAD8/wkAAAAQAAYAAAD9/wgAAAARAAUAAAD9/wkAAAARAAYAAAAEAAkAAAAQAAUAAAAEAAoAAAAQAAYAAAAFAAkAAAARAAUAAAAFAAoAAAARAAYAAAD//wQAAAAQAAUAAAD//wUAAAAQAAYAAAAAAAQAAAARAAUAAAAAAAUAAAARAAYAAAA=")
+tile_set = SubResource("TileSet_xsobc")
+
+[connection signal="pressed" from="HUD/Background/VBoxContainer/DeleteButton" to="HUD" method="update_ui"]
+[connection signal="pressed" from="HUD/Background/VBoxContainer/DeleteButton" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_pressed"]
+[connection signal="pressed" from="HUD/Background/VBoxContainer/PlantButton" to="HUD/Background/VBoxContainer/PlantButton" method="_on_pressed"]
+[connection signal="pressed" from="HUD/Background/GridContainer/Slot1/Icon/Button" to="HUD/Background/GridContainer/Slot1/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="HUD/Background/GridContainer/Slot1/Icon/Button" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="HUD/Background/GridContainer/Slot2/Icon/Button" to="HUD/Background/GridContainer/Slot2/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="HUD/Background/GridContainer/Slot2/Icon/Button" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="HUD/Background/GridContainer/Slot3/Icon/Button" to="HUD/Background/GridContainer/Slot3/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="HUD/Background/GridContainer/Slot3/Icon/Button" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="HUD/Background/GridContainer/Slot4/Icon/Button" to="HUD/Background/GridContainer/Slot4/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="HUD/Background/GridContainer/Slot4/Icon/Button" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="HUD/Background/GridContainer/Slot5/Icon/Button" to="HUD/Background/GridContainer/Slot5/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="HUD/Background/GridContainer/Slot5/Icon/Button" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="HUD/Background/GridContainer/Slot6/Icon/Button" to="HUD/Background/GridContainer/Slot6/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="HUD/Background/GridContainer/Slot6/Icon/Button" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="HUD/Background/GridContainer/Slot7/Icon/Button" to="HUD/Background/GridContainer/Slot7/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="HUD/Background/GridContainer/Slot7/Icon/Button" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="HUD/Background/GridContainer/Slot8/Icon/Button" to="HUD/Background/GridContainer/Slot8/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="HUD/Background/GridContainer/Slot8/Icon/Button" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="HUD/Background/GridContainer/Slot9/Icon/Button" to="HUD/Background/GridContainer/Slot9/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="HUD/Background/GridContainer/Slot9/Icon/Button" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="HUD/Background/GridContainer/Slot10/Icon/Button" to="HUD/Background/GridContainer/Slot10/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="HUD/Background/GridContainer/Slot10/Icon/Button" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="HUD/Background/GridContainer/Slot11/Icon/Button" to="HUD/Background/GridContainer/Slot11/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="HUD/Background/GridContainer/Slot11/Icon/Button" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
+[connection signal="pressed" from="HUD/Background/GridContainer/Slot12/Icon/Button" to="HUD/Background/GridContainer/Slot12/Icon/Button" method="_on_pressed"]
+[connection signal="slot_pressed" from="HUD/Background/GridContainer/Slot12/Icon/Button" to="HUD/Background/VBoxContainer/DeleteButton" method="_on_button_slot_pressed"]
